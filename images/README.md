@@ -1,1 +1,0 @@
-almacenamientos de imagenes
